@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Dragon Jump - by Shaista</title>
+    <link rel="stylesheet" href="dragon-game.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <!-- Watermark -->
+    <div class="watermark">
+      <span class="brand">Created by</span>
+      <span class="name">Shaista Zeb</span>
+    </div>
+
+    <!-- Background elements -->
+    <div class="clouds">
+      <div class="cloud cloud1">☁️</div>
+      <div class="cloud cloud2">☁️</div>
+      <div class="cloud cloud3">☁️</div>
+    </div>
+
+    <!-- Game Container -->
+    <div class="game-wrapper">
+      <div class="header">
+        <div class="title">🐉 Dragon Jump</div>
+        <div class="stats">
+          <div class="stat-box">
+            <div class="stat-label">Score</div>
+            <div id="score" class="stat-value">0</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Best</div>
+            <div id="best-score" class="stat-value">0</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Level</div>
+            <div id="level" class="stat-value">1</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-area">
+        <div id="character">🐉</div>
+        <div id="block">🔥</div>
+      </div>
+
+      <div class="footer">
+        <div class="instructions" id="instructions">
+          Click anywhere or press <strong>SPACE</strong> to jump!
+        </div>
+        <button id="retry" class="retry-btn">🔄 Play Again</button>
+      </div>
+    </div>
+  </body>
+  <script src="dragon-game.js"></script>
+</html>
